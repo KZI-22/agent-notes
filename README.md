@@ -1,6 +1,10 @@
 # How Mainstream Agents Design Memory: Muse, Hermes, and Claude Code
 
-[中文版](README.zh-CN.md) | English
+<div align="center">
+
+**English** | [简体中文](README.zh-CN.md)
+
+</div>
 
 This post rounds up my recent reading on how the major agents design their memory, plus a few thoughts of my own from building agents. The three I'll cover are Muse, Hermes, and Claude Code.
 

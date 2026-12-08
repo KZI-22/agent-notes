@@ -1,6 +1,10 @@
 # 主流 Agent 的记忆架构：Muse、Hermes 与 Claude Code
 
-中文 | [English](README.md)
+<div align="center">
+
+[English](README.md) | **简体中文**
+
+</div>
 
 本文整理一下近期在开发 Agent 的时候，对于各大主流 Agent 的记忆设计架构的拜读以及个人的见解。涉及的 Agent 有 Muse、Hermes、Claude Code。
 
